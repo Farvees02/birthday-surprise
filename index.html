@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>❤️ Happy Birthday My Sappa - From Farvees ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <audio id="bgMusic" loop preload="auto">
+        <source src="./music/song.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+    <div id="welcome">
+
+        <h1>❤️ Welcome ❤️</h1>
+    
+        <h2>Happy Birthday Surprise</h2>
+    
+        <button onclick="enterSite()">
+            Enter 💖
+        </button>
+    
+    </div>
+    <div id="passwordScreen">
+
+        <h1>🔐 Secret Password</h1>
+    
+        <p>💝 ஒரு சிறிய ரகசியம் உங்களுக்காக காத்திருக்கிறது... Password-ஐ உள்ளிடுங்கள் ❤️</p>
+    
+        <input
+            type="password"
+            id="passwordInput"
+            placeholder="Enter password"
+        >
+    
+        <button onclick="checkPassword()">
+            Unlock ❤️
+        </button>
+    
+        <p id="passwordMessage"></p>
+        <div class="stars">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+    <div class="hearts">
+        <span>❤️</span>
+        <span>💖</span>
+        <span>💕</span>
+        <span>💗</span>
+        <span>💞</span>
+        <span>❤️</span>
+    </div><div class="container" id="main">
+    <img id="photo" src="images/photo1.jpeg" alt="Naathiya">
+<h1>🎂 Happy Birthday ❤️</h1>
+
+<h2>My Sappa ❤️</h2>
+
+<p>என் வாழ்க்கையின் அழகான பரிசு நீ தான் ❤️</p>
+
+<button onclick="showLove()">
+🎁 Open My Surprise
+</button>
+
+<div id="loveLetter"></div>
+<div id="cake" style="display:none;">
+
+    <div class="cake">
+        🎂
+    </div>
+
+    <h2>Happy Birthday My sappa ❤️</h2>
+
+    <p>May Allah bless you with happiness forever 🤲❤️</p>
+
+</div>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+</body>
+</html>
